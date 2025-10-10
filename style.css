@@ -107,6 +107,111 @@ footer {
     background-color: #232323;
     color: #dddddd;
     position: fixed;
-    bottom: 0;
+    bottom: 0; 
     width: 100%;
+}
+
+/* Media Queries */
+@media (max-width: 576px) {
+    nav {
+        background-color: #8fb6ff;
+    }
+
+    .menu-hamburguer {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    main {
+        padding: 1rem;
+        padding-bottom: 5rem;
+    }
+
+    article {
+        flex-direction: column;
+        height: auto;
+        
+        img {
+            width: 100%;
+            border-radius: 0.25rem;
+        }
+    }
+}
+
+/* Celular paisagem (landscape) */
+@media (min-width: 576px) {
+    nav {
+        background-color: #f3e138;
+    }
+
+    .menu-hamburguer {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    main {
+        padding: 1rem;
+        padding-bottom: 5rem;
+    }
+
+    article {
+        flex-direction: column;
+        height: auto;
+        
+        img {
+            width: 100%;
+            border-radius: 0.25rem;
+        }
+    }
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+    nav {
+        background-color: #8cf338;
+    }
+}
+
+/* Notebook */
+@media (min-width: 992px) {
+    nav {
+        background-color: #ff5f69;
+    }
+
+    .menu-hamburguer {
+        display: none;
+    }
+
+    .menu {
+        display: flex;
+    }
+
+    main {
+        padding: 2rem;
+        padding-bottom: 5rem;
+    }
+
+    article {
+        flex-direction: row;
+        height: 16rem;
+        
+        img {
+            height: 100%;
+            width: 20rem;
+            border-radius: 0.25rem;
+        }
+    }
+}
+
+/* Desktop */
+@media (min-width: 1280px) {
+    nav {
+        background-color: #686a73;
+    }
 }
